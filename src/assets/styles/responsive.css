@@ -1,0 +1,933 @@
+/* Galobal Responsivness Started here */
+@media screen and (max-width: 1199px) {
+    h1 {
+        font-size: 52px;
+        line-height: 58px;
+    }
+
+    h2 {
+        font-size: 32px;
+        line-height: 38px;
+    }
+
+    h2 span {
+        font-size: 32px;
+        line-height: 38px;
+    }
+
+    h3 {
+        font-size: 22px;
+        line-height: 28px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .container {
+        max-width: 959px;
+    }
+
+    h1 {
+        font-size: 38px;
+        line-height: 44px;
+    }
+
+    h2 {
+        font-size: 30px;
+        line-height: 36px;
+    }
+
+    h2 span {
+        font-size: 30px;
+        line-height: 36px;
+    }
+
+    h3 {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    h4 {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    h5 {
+        font-size: 14px;
+        line-height: 20px;
+
+    }
+
+    h6 {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    button {
+        font-size: 16px;
+        line-height: 22px;
+        padding: 10px 35px;
+
+    }
+
+    a {
+        font-size: 14px;
+        line-height: 20px;
+
+    }
+
+    span {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+
+    .hover2,
+    .hover1 {
+        font-size: 16px;
+        line-height: 22px;
+        padding: 10px 24px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+
+    h1 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    h2 {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    h2 span {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    h3 {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    h4 {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    p {
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    button {
+        font-size: 16px;
+        line-height: 22px;
+        padding: 10px 35px;
+
+    }
+}
+
+/* Galobal Responsivness Ended here */
+/* =====  Header Section Started  ====== */
+
+@media screen and (max-width: 991px) {
+    header .menu-toggle {
+        margin-inline-start: 15px;
+    }
+
+    header .DesktopLogo {
+        flex-grow: 1;
+    }
+
+    header .sidebar-logo img {
+        width: 150px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+    header .DesktopLogo img {
+        width: 140px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    header .sidebar {
+        width: 260px;
+    }
+
+    header .DesktopLogo img {
+        width: 120px;
+    }
+
+    header .Open_Search {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    header .menu-toggle {
+        width: 30px;
+        height: 30px;
+        font-size: 18px;
+    }
+
+    header .close-btn {
+        width: 30px;
+        height: 30px;
+        font-size: 18px;
+    }
+
+    header .search-modal {
+        min-width: unset;
+        width: 100%;
+        flex-direction: column-reverse;
+        padding: 15px 15px 15px 15px;
+    }
+
+    header .search-input {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    header .search-btn {
+        width: 100%;
+    }
+
+    header .close-search {
+        display: none;
+    }
+
+}
+
+/* =====  Header Section Ended  ====== */
+/* =====  Hero Section Started  ====== */
+@media screen and (max-width: 1399px) {
+    .Hero .text-center {
+        width: 80%;
+    }
+
+}
+
+@media screen and (max-width: 1199px) {
+    .Hero .text-center {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .Hero {
+        padding: 75px 0px;
+    }
+
+    .Hero .text-center {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .Hero h1 span {
+        font-size: 38px;
+        line-height: 44px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+    .Hero {
+        padding: 60px 0px;
+    }
+
+    .Hero .text-center {
+        gap: 10px;
+    }
+
+    .Hero h1 span {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+}
+
+@media screen and (max-width: 360px) {
+    .Hero .mt-2 {
+        width: 100%;
+    }
+
+    .Hero a {
+        width: 100%;
+    }
+
+}
+
+/* =====  Hero Section Ended  ====== */
+/* =====  Who Section Started  ====== */
+@media screen and (max-width: 1399px) {
+    .Who .Exp_Box {
+        padding: 10px;
+        bottom: 0%;
+    }
+
+}
+
+@media screen and (max-width: 1199px) {
+    .Who .Exp_Box {
+        bottom: 5%;
+        right: 20%;
+    }
+
+
+    .Who .h-100 img {
+        height: 47%;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .Who {
+        padding: 70px 0px;
+    }
+
+    .Who .h-100 img {
+        display: none;
+    }
+
+    .Who .Exp_Box {
+        position: static;
+    }
+
+    .Who span {
+        font-size: 30px;
+        line-height: 36px;
+    }
+
+    .Who .text-center {
+        width: 80%;
+        margin: auto;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+    .Who {
+        padding: 50px 0px;
+    }
+
+    .Who span {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .Who .text-center {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .Who .mt-2 {
+        width: 100%;
+    }
+
+    .Who .mt-2 a {
+        width: 100%;
+    }
+
+    .Who .Exp_Box {
+        width: 100%;
+    }
+}
+
+/* =====  Who Section Ended  ====== */
+/* =====  Counters Section Started  ====== */
+@media screen and (max-width: 991px) {
+    .Counters {
+        padding: 70px 0px;
+    }
+
+    .Counters .row {
+        row-gap: 50px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+    .Counters {
+        padding: 50px 0px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .Counters hr {
+        display: none;
+    }
+
+    .Counters figure img {
+        width: 28px;
+    }
+
+    .Counters figure {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+/* =====  Counters Section Ended  ====== */
+/* =====  Counters Section Ended  ====== */
+@media screen and (max-width: 991px) {
+    .What {
+        padding: 70px 0px;
+    }
+
+    .What .icon-bg img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .What .text-center {
+        padding-bottom: 30px;
+        width: 80%;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+    .What {
+        padding: 50px 0px;
+    }
+
+    .What .text-center {
+        padding-bottom: 20px;
+        width: 100%;
+    }
+
+    .What .row {
+        row-gap: 20px;
+    }
+
+    .What figure img {
+        height: 200px;
+        object-fit: cover;
+    }
+}
+
+/* =====  Counters Section Ended  ====== */
+/* =====  Choose Section Started  ====== */
+@media screen and (max-width: 1199px) {
+    .Choose figure img {
+        width: 48%;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .Choose {
+        padding-bottom: 70px;
+    }
+
+    .Choose .clock {
+        position: static;
+        transform: rotate(0deg);
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+    .Choose {
+        padding-bottom: 50px;
+    }
+
+    .Choose .row {
+        row-gap: 20px;
+    }
+
+    .Choose figure img {
+        display: none;
+    }
+
+    .Choose .main_part {
+        gap: 0px;
+    }
+
+    .Choose .clock strong {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .Choose ul li {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+}
+
+@media screen and (max-width: 360px) {
+    .Choose hr {
+        width: 45px;
+    }
+
+    .Choose .mt-2 {
+        width: 100%;
+    }
+
+    .Choose .mt-2 a {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+/* =====  Choose Section Ended  ====== */
+/* =====  Choose Section Started  ====== */
+@media screen and (max-width: 991px) {
+    .Suppoters {
+        padding: 70px 0px;
+    }
+
+    .Suppoters .BG {
+        padding: 70px 0px;
+    }
+
+    .Suppoters .text-center {
+        width: 70%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .Suppoters {
+        padding: 50px 0px;
+    }
+
+    .Suppoters .BG {
+        padding: 50px 0px;
+    }
+
+    .Suppoters .text-center {
+        width: 100%;
+    }
+
+    .Suppoters .PlayBG a {
+        width: 45px;
+        height: 45px;
+        font-size: 14px;
+    }
+}
+
+/* =====  Choose Section Ended  ====== */
+/* =====  Services Section Started  ====== */
+@media screen and (max-width: 991px) {
+    .Services {
+        padding: 70px 0px;
+    }
+
+    .Services .text-center {
+        width: 70%;
+        gap: 15px;
+        padding-bottom: 30px;
+    }
+
+    .Services .Box {
+        width: 180px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+    .Services {
+        padding: 50px 0px;
+    }
+
+    .Services .text-center {
+        width: 100%;
+        gap: 10px;
+        padding-bottom: 20px;
+    }
+
+    .Services .row {
+        row-gap: 20px;
+    }
+
+    .Services .Ser_Card figure {
+        width: 76%;
+    }
+
+}
+
+@media screen and (max-width: 420px) {
+    .Services .Ser_Card figure {
+        width: 100%;
+    }
+
+}
+
+/* =====  Services Section Ended  ====== */
+/* =====  Request Section Started  ====== */
+@media screen and (max-width: 991px) {
+    .Request {
+        padding: 70px 0px;
+    }
+
+    .Request .text-center {
+        width: 80%;
+        padding-bottom: 30px;
+    }
+
+    .Request textarea,
+    .Request input {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .Request select {
+        font-size: 14px;
+        line-height: 20px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .Request {
+        padding: 50px 0px;
+    }
+
+    .Request .row {
+        row-gap: 20px;
+    }
+
+    .Request .text-center {
+        width: 100%;
+        gap: 10px;
+        padding-bottom: 20px;
+    }
+
+    .Request textarea,
+    .Request input {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .Request select {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .Request .FormBG {
+        padding: 30px;
+    }
+
+}
+
+@media screen and (max-width: 360px) {
+    .Request .FormBG {
+        padding: 20px;
+    }
+
+    .Request .mt-0 {
+        width: 100%;
+    }
+
+    .Request .mt-0 button {
+        width: 100%;
+    }
+
+    .Request hr {
+        width: 50px;
+    }
+
+}
+
+/* =====  Request Section Ended  ====== */
+/* =====  Gallery Section Started  ====== */
+@media screen and (max-width: 991px) {
+    .Gallery {
+        padding: 70px 0px;
+    }
+
+    .Gallery .text-center {
+        padding-bottom: 20px;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .Gallery {
+        padding: 50px 0px;
+    }
+
+    .Gallery .row {
+        row-gap: 20px;
+    }
+}
+
+/* =====  Gallery Section Ended  ====== */
+/* =====  Testimonials Section Started  ====== */
+@media screen and (max-width: 991px) {
+    .Testimonials {
+        padding-bottom: 70px;
+    }
+
+    .Testimonials .swiper-button-next,
+    .Testimonials .swiper-button-prev {
+        width: 40px;
+        height: 40px;
+    }
+
+    .Testimonials .user-img img {
+        width: 100px;
+        height: 100px;
+        object-position: top;
+        border: 4px solid #fff;
+    }
+
+    .Testimonials .swiper-button-prev {
+        top: 42%;
+    }
+
+    .Testimonials .swiper-button-next {
+        top: 42%;
+    }
+
+    .Testimonials .user-img img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .Testimonials .quote {
+        width: 25px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+    .Testimonials {
+        padding-bottom: 50px;
+    }
+
+    .Testimonials .swiper-button-next,
+    .Testimonials .swiper-button-prev {
+        width: 30px;
+        height: 30px;
+    }
+
+    .Testimonials .swiper-button-prev::after,
+    .Testimonials .swiper-button-next::after {
+        font-size: 12px;
+    }
+
+    .Testimonials .swiper-button-prev {
+        left: 5%;
+    }
+
+    .Testimonials .swiper-button-next {
+        right: 5%;
+    }
+
+    .Testimonials .user-img {
+        margin-bottom: 20px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+    .Testimonials .testimonial-box {
+        padding: 20px;
+    }
+
+    .Testimonials .testimonial-content {
+        width: 100%;
+    }
+
+    .Testimonials .text-center .desc {
+        width: 100%;
+    }
+
+    .Testimonials .testimonial-swiper {
+        width: 100%;
+        margin-top: 25px;
+    }
+
+}
+
+/* =====  Testimonials Section Ended  ====== */
+/* =====  FAQS Section Started  ====== */
+@media screen and (max-width: 991px) {
+    .FAQS {
+        padding: 70px 0px;
+    }
+
+    .FAQS .row {
+        row-gap: 40px;
+    }
+
+    .FAQS .faq-question .number {
+        font-size: 12px;
+        padding: 6px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .FAQS {
+        padding: 50px 0px;
+    }
+
+    .FAQS .text-center {
+        padding-bottom: 25px;
+    }
+}
+
+/* =====  FAQS Section Ended  ====== */
+/* =====  Blogs Section Started  ====== */
+@media screen and (max-width: 991px) {
+    .Blogs {
+        padding: 70px 0px;
+    }
+
+    .Blogs .blog_text {
+        padding-right: 30px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .Blogs {
+        padding: 50px 0px;
+    }
+
+    .Blogs .blog_text {
+        padding-right: 0px;
+    }
+
+    .Blogs .swiper-button-prev-custom,
+    .Blogs .swiper-button-next-custom {
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+        padding: 0px;
+    }
+}
+
+/* =====  Blogs Section Ended  ====== */
+/* =====  Brands Section Started  ====== */
+@media screen and (max-width:1199px) {
+    .Brands .swipper img {
+        width: 200px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .Brands {
+        padding: 70px 0px;
+    }
+}
+
+@media screen and (max-width:767px) {
+    .Brands {
+        padding: 50px 0px;
+    }
+
+    .Brands .swipper img {
+        width: 150px;
+    }
+}
+
+@media screen and (max-width:480px) {
+    .Brands .swipper img {
+        width: 100px;
+    }
+
+    .Brands .swiper-backface-hidden .swiper-slide {
+        margin: 0px 10px !important;
+    }
+
+}
+
+/* =====  Brands Section Ended  ====== */
+/* =====  Footer Section Started  ====== */
+@media screen and (max-width: 991px) {
+    footer {
+        margin-top: 70px;
+        padding: 70px 0px 20px;
+    }
+
+    footer .cont_icons {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    footer .F_logo img {
+        width: 180px;
+    }
+
+    footer .Input_Gr {
+        padding: 10px 10px;
+    }
+
+    footer .Input_Gr input {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    footer .social_icons .social {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+    footer {
+        margin-top: 50px;
+        padding: 50px 0px 20px;
+    }
+
+    footer .row {
+        row-gap: 25px;
+    }
+
+    footer .hr {
+        display: none;
+    }
+
+    footer .gap-md-5 {
+        justify-content: space-between;
+    }
+
+    footer .footer_content .row:first-child {
+        order: 2;
+    }
+
+    footer .footer_content {
+        gap: 30px;
+    }
+
+    footer .side_C,
+    footer .side_B,
+    footer .side_A {
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    footer .hover1,
+    footer form .hover1,
+    footer .mt-0,
+    footer form .mb-0,
+    footer form {
+        width: 100%;
+    }
+
+    /* 
+    footer .hover1,
+    footer .mt-0 {} */
+
+    footer .copyright {
+        border-top: 1px solid #fff;
+        border-style: dashed;
+        padding-top: 20px;
+        margin-top: 20px;
+    }
+}
+
+/* =====  Footer Section Ended  ====== */
