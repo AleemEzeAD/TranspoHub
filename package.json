@@ -1,7 +1,7 @@
 {
   "name": "transpo-hub",
   "version": "0.1.0",
-  "homepage": "https://AleemEzeAD.github.io/transpo-hub",
+  "homepage": "https://AleemEzeAD.github.io/TranspoHub",
   "private": true,
   "dependencies": {
     "@fortawesome/fontawesome-free": "^6.7.2",
